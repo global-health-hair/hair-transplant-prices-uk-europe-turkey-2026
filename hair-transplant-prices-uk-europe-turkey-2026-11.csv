@@ -1,0 +1,13 @@
+country,figure_published,currency,source_type,source_url,literal_fragment,verified_on
+UK,1995-15000 (range),GBP,clinic (blog analysis),https://wimpole.com/blog/hair-transplant-cost-uk-analysis/,"prices ranging from £1,995 to £15,000",2026-11-24
+UK,"3500-6000 (most patients, 1500-3500 grafts)",GBP,clinic,https://harleystreethairline.co.uk/hair-transplant-cost-uk-2026/,"pay between £3,500 and £6,000",2026-11-24
+Scotland,"3000-7000 (one session, max 3000 grafts)",GBP,local guide,https://www.hairtransplantglasgow.org/,"between £3,000 and £7,000 for a 1 session of a maximum of 3,000 grafts",2026-11-24
+Sweden,43000 (1000 grafts FUE),SEK,clinic,https://nordichair.com/en/hair-transplant/prices-for-hair-transplant,1 000 grafts | Price FUE | 43 000 SEK,2026-11-24
+Norway,50000-83000 incl VAT,NOK,directory,https://www.best-hair-clinics.com/clinics/masterkliniken-oslo.html,from 50 000 - 83 000 NOK incl VAT,2026-11-24
+Denmark,from 25000 (indicative starting prices) to 55000,DKK,clinic,https://novohair.dk/priser-haartransplantation/,vejledende startpriser fra 25.000 kr ... 55.000 kr.,2026-11-24
+Ireland,3000-8500 (Dublin),EUR,clinic,https://www.kslclinic.co.uk/dublin-hair-transplants-costs/,"ranges from around €3,000 to €8,500",2026-11-24
+Ireland,4000-7500 (FUE),EUR,clinic,https://www.ailesburyhairclinic.ie/how-much-does-a-hair-transplant-cost-in-ireland/,"FUE hair transplant procedures generally range from €4,000 to €7,500",2026-11-24
+Netherlands,4300 (1000 grafts); 6600 (3000 grafts),EUR,clinic,https://www.zantmankliniek.nl/haartransplantatie/kosten/,1000 grafts | € 4.300,2026-11-24
+USA,"11229 (average, FUE)",USD,aggregator (patient-reported; 1577 reviews),https://www.realself.com/surgical/fue-hair-transplant/cost,"The average cost of follicular unit excision (FUE) hair transplant surgery is $11,229, according to 1,577 patient reviews on RealSelf",2026-11-24
+USA,3919-10640 (national average range),USD,financing provider (cost guide),https://carecredit.com/well-u/health-wellness/hair-transplant-cost,"The national average cost of a hair transplant ranges between $3,919 and $10,640",2026-11-24
+Turkey (author),"1990 (Premium, FUE Sapphire); 2390 (Premium Plus, with return flights up to 400); DHI +185 on either package",EUR,author (conflict of interest),https://globalhealthhair.com/hair-transplant-turkey-cost/,"Premium €1,990 (FUE Sapphire) or Premium Plus €2,390 (with return flights up to €400) — fixed, whatever the number of grafts. DHI is an optional upgrade: +€185 on either package.",2026-11-27
