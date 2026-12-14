@@ -56,3 +56,16 @@ Contact: info@globalhealthhair.com
 [UK, Europe and USA prices vs a fixed-price package in Turkey](https://hairtransplantturkeypricesghh.wordpress.com/2026/12/05/hair-transplant-prices-in-the-uk-europe-and-the-usa-vs-a-fixed-price-package-in-turkey-published-figures-november-2026/)
 
 [What clinics actually publish: hair transplant prices in 2026](https://medium.com/@global_health_hair/what-clinics-actually-publish-hair-transplant-prices-in-the-uk-europe-and-turkey-2026-data-a1e2990cf8ec)
+
+## Data mirrors and related resources
+
+- Dataset mirror on Kaggle: https://www.kaggle.com/datasets/globalhealthhair/hair-transplant-prices-2026-uk-europe-and-turkey
+- Dataset record on Mendeley Data: https://data.mendeley.com/datasets/mzzg9vjsck/1
+- Interactive chart on Tableau Public: https://public.tableau.com/app/profile/global.health.hair/viz/Hairtransplantprices2026UKEuropeUSAvsTurkey/Hoja1
+- Infographic version on Infogram: https://infogram.com/hair-transplant-prices-uk-europe-turkey-2026-11pdf-1h0r6rzdwdyel4e
+- Report as a readable document on Issuu: https://issuu.com/globalhealthhairde/docs/hair_transplant_prices_in_the_uk_ireland_the_net
+- Flipbook edition on Heyzine: https://heyzine.com/flip-book/ac4cf8e51b.html
+- Summary site on Google Sites: https://sites.google.com/view/hair-transplant-prices-2026-uk
+- Seven price questions UK patients ask (Telegraph): https://telegra.ph/Hair-transplant-in-Turkey-7-price-questions-UK-patients-ask-with-published-figures-12-08
+- Author page on Academia.edu: https://independent.academia.edu/GlobalHealthHair
+- Overview page on Wix: https://info186157.wixsite.com/global-health-hair-1
