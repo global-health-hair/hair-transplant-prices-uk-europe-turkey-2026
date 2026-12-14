@@ -43,3 +43,16 @@ The author's own row was re-checked on 27 November 2026 against the [published p
 Global Health Hair — Marketing Department (2026). *Hair transplant prices in the UK, Ireland, the Netherlands, the Nordics and the USA vs a fixed-price package in Turkey — open dataset* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.24528532
 
 Contact: info@globalhealthhair.com
+
+
+## Further reading
+
+[A checklist before you compare hair transplant quotes](https://hair-transplant-quote-checklist.mystrikingly.com/)
+
+[Five surprises to rule out before you book a hair transplant in Turkey](https://write.as/17absmfqj1xy2)
+
+[Practical sheet: what a fixed-price package in Istanbul includes](https://aeolian-tourmaline-874.notion.site/Hair-transplant-in-Istanbul-what-a-fixed-price-package-includes-practical-sheet-42f339d96a45804d986aff3dcf0911b3)
+
+[UK, Europe and USA prices vs a fixed-price package in Turkey](https://hairtransplantturkeypricesghh.wordpress.com/2026/12/05/hair-transplant-prices-in-the-uk-europe-and-the-usa-vs-a-fixed-price-package-in-turkey-published-figures-november-2026/)
+
+[What clinics actually publish: hair transplant prices in 2026](https://medium.com/@global_health_hair/what-clinics-actually-publish-hair-transplant-prices-in-the-uk-europe-and-turkey-2026-data-a1e2990cf8ec)
